@@ -41,3 +41,54 @@ C:\Users\benja\source\repos\SQTTestInterface\bin\Debug\InventoryService55.Wcf.dl
 C:\Users\benja\source\repos\SQTTestInterface\bin\Debug\VMware.Binding.Wcf.dll
 C:\Users\benja\source\repos\SQTTestInterface\obj\Debug\SQTTestInterface.ComponentsLoadingWindow.resources
 C:\Users\benja\source\repos\SQTTestInterface\obj\Debug\SQTTestInterface.g.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\SQTTestInterface.exe.config
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\SQTTestInterface.exe
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\SQTTestInterface.pdb
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\InternalVimService50.Wcf.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\InventoryService55.Wcf.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Bcl.Cryptography.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Renci.SshNet.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Buffers.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Formats.Asn1.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Memory.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.ValueTuple.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\VimService.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\VMware.Binding.Wcf.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\VMware.Vim.dll
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Bcl.Cryptography.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\Renci.SshNet.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Buffers.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Formats.Asn1.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Memory.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\bin\Debug\System.ValueTuple.xml
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQT Management.csproj.AssemblyReference.cache
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQT Management.csproj.SuggestedBindingRedirects.cache
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.exe.config
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.g.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.ChangeLocalPasswordForm.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.ComponentsLoadingWindow.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.LoginForm.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.Properties.Resources.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.Resources.StringResources.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.MainInterface.resources
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQT Management.csproj.GenerateResource.cache
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQT Management.csproj.CoreCompileInputs.cache
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQT Mana.6F70218A.Up2Date
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.exe
+C:\Users\benjaminhmlucas\source\repos\C-Sharp\SQTTestInterface\obj\Debug\SQTTestInterface.pdb
